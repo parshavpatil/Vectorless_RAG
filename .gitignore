@@ -1,0 +1,141 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================
+# Virtual Environments
+# ==========================
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+*.env
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+.history/
+
+# ==========================
+# PyCharm
+# ==========================
+.idea/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# Cache
+# ==========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ==========================
+# Streamlit Secrets
+# ==========================
+.streamlit/secrets.toml
+
+# ==========================
+# LangChain / Vector Stores
+# ==========================
+chroma_db/
+chroma/
+vectorstore/
+vectorstores/
+faiss_index/
+faiss/
+storage/
+
+# ==========================
+# Database Files
+# ==========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================
+# Model Files
+# ==========================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.bin
+
+# ==========================
+# Data Files (Optional)
+# Uncomment if datasets are large
+# ==========================
+# data/
+# datasets/
+
+# ==========================
+# Node.js (if frontend exists)
+# ==========================
+node_modules/
+npm-debug.log*
+
+# ==========================
+# Build Files
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Temporary Files
+# ==========================
+temp/
+tmp/
+*.tmp
+
+# ==========================
+# Coverage Reports
+# ==========================
+.coverage
+htmlcov/
+
+# ==========================
+# Generated PDFs/Reports
+# ==========================
+reports/
+generated_reports/
+
+# ==========================
+# API Keys & Secrets
+# ==========================
+secrets.json
+credentials.json
+service_account.json
